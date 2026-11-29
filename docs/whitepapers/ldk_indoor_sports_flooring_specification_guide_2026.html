@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Indoor Sports Hardwood Flooring Engineering Specification Guide</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@page {
+    size: A4 portrait;
+    margin: 18mm 16mm 18mm 16mm;
+    @bottom-center {
+        content: "LDK Sports Equipment • Official Engineering Whitepaper";
+        font-family: 'Inter', sans-serif;
+        font-size: 8pt;
+        color: #94a3b8;
+    }
+    @bottom-right {
+        content: counter(page);
+        font-family: 'Inter', sans-serif;
+        font-size: 8pt;
+        color: #64748b;
+    }
+}
+
+* {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #1e293b;
+    background: #ffffff;
+    line-height: 1.6;
+    font-size: 10pt;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cover Page */
+.cover-page {
+    page-break-after: always;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(135deg, #091322 0%, #112240 60%, #1e3a8a 100%);
+    color: #f8fafc;
+    padding: 40px 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.cover-header {
+    border-bottom: 2px solid #38bdf8;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cover-logo-text {
+    font-size: 16pt;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #38bdf8;
+    text-transform: uppercase;
+}
+
+.cover-doc-id {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9pt;
+    color: #94a3b8;
+    background: rgba(255,255,255,0.08);
+    padding: 4px 10px;
+    border-radius: 4px;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.cover-main {
+    margin: 40px 0;
+}
+
+.cover-tag {
+    display: inline-block;
+    background: #0284c7;
+    color: #ffffff;
+    font-size: 8.5pt;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.cover-title {
+    font-size: 24pt;
+    font-weight: 800;
+    line-height: 1.25;
+    color: #ffffff;
+    margin: 0 0 15px 0;
+}
+
+.cover-subtitle {
+    font-size: 12pt;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #cbd5e1;
+    margin: 0 0 30px 0;
+}
+
+.cover-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.highlight-box {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 6px;
+    padding: 12px;
+}
+
+.highlight-val {
+    font-size: 14pt;
+    font-weight: 700;
+    color: #38bdf8;
+    margin-bottom: 4px;
+}
+
+.highlight-lbl {
+    font-size: 7.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #94a3b8;
+}
+
+.cover-footer {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 8.5pt;
+    color: #94a3b8;
+}
+
+.cover-author strong {
+    color: #ffffff;
+}
+
+.cover-link a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Document Body Styling */
+h1, h2, h3, h4 {
+    color: #0f172a;
+    font-weight: 700;
+    line-height: 1.3;
+    page-break-after: avoid;
+}
+
+h2 {
+    font-size: 14pt;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 6px;
+    margin-top: 24px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+}
+
+h2::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 18px;
+    background: #0284c7;
+    margin-right: 8px;
+    border-radius: 2px;
+}
+
+h3 {
+    font-size: 11pt;
+    color: #1e3a8a;
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+}
+
+a {
+    color: #0284c7;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 8.5pt;
+    page-break-inside: avoid;
+}
+
+th {
+    background: #0f172a;
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 8px 10px;
+    border: 1px solid #1e293b;
+}
+
+td {
+    padding: 7px 10px;
+    border: 1px solid #cbd5e1;
+    color: #334155;
+}
+
+tr:nth-child(even) td {
+    background: #f8fafc;
+}
+
+/* Callout & Math Boxes */
+.math-card {
+    background: #f1f5f9;
+    border-left: 4px solid #0284c7;
+    padding: 12px 16px;
+    margin: 14px 0;
+    border-radius: 0 6px 6px 0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9pt;
+    color: #0f172a;
+    page-break-inside: avoid;
+}
+
+.math-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    color: #0284c7;
+    font-size: 9pt;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.checklist {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+}
+
+.checklist-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 8px;
+    font-size: 9pt;
+}
+
+.check-badge {
+    color: #059669;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.author-box {
+    margin-top: 30px;
+    padding: 16px 20px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    page-break-inside: avoid;
+}
+
+.author-title {
+    font-size: 11pt;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+</style>
+</head>
+<body>
+
+<!-- Cover Page -->
+<div class="cover-page">
+    <div class="cover-header">
+        <div class="cover-logo-text">LDK SPORTS EQUIPMENT</div>
+        <div class="cover-doc-id">WP-2026-ENG-FLOOR-02</div>
+    </div>
+    <div class="cover-main">
+        <div class="cover-tag">TECHNICAL SPECIFICATION GUIDE</div>
+        <h1 class="cover-title">Indoor Sports Hardwood Flooring Engineering Specification Guide</h1>
+        <div class="cover-subtitle">Biomechanics, DIN 18032-2 & EN 14904 Type A4 Standards, and Multi-Sport Structural Subfloor Design</div>
+        
+        <div class="cover-highlights">
+            <div class="highlight-box">
+                <div class="highlight-val">KA ≥ 58%</div>
+                <div class="highlight-lbl">DIN 18032-2 Force Reduction</div>
+            </div>
+            <div class="highlight-box">
+                <div class="highlight-val">BR ≥ 93%</div>
+                <div class="highlight-lbl">Kinetic Ball Rebound</div>
+            </div>
+            <div class="highlight-box">
+                <div class="highlight-val">Type A4</div>
+                <div class="highlight-lbl">EN 14904 Area-Elastic Class</div>
+            </div>
+        </div>
+    </div>
+    <div class="cover-footer">
+        <div class="cover-author">
+            Published by <strong>LDK Sports Equipment Engineering Dept.</strong><br>
+            Release Date: November 2026 • Global Edition
+        </div>
+        <div class="cover-link">
+            Official Portal: <a href="https://www.ldksportsequipment.com/">ldksportsequipment.com</a>
+        </div>
+    </div>
+</div>
+
+<!-- Main Body -->
+<h2>1. Executive Summary & Biomechanical Impact Dynamics</h2>
+<p>Modern sports hall and athletic facility architecture requires reconciling two diametrically opposing mechanical objectives: providing a dimensionally stable, rigid surface capable of predictable athletic ball response, while simultaneously delivering progressive elastic deformation to safeguard human musculoskeletal structures from repetitive impact trauma.</p>
+<p>Direct-adhered synthetic floors or unyielding concrete assemblies transfer up to four times an athlete's body weight directly back into the ankle, patellar tendon, and lumbar spine. An engineered <a href="https://www.ldksportsequipment.com/sprung-sports-wood-flooring/">sprung floor</a> system resolves this biomechanical paradox. By decoupling the playing surface from the rigid concrete slab through a multi-tier subterranean substructure of resilient elastomeric cushions and suspended battens, area-elastic sprung floors dissipate kinetic energy across an expansive deflection basin.</p>
+
+<div class="math-card">
+    <div class="math-title">Linear Impulse-Momentum Deceleration Physics</div>
+    J = ∫ F dt = Δp<br><br>
+    Peak Ground Reaction Force (GRF) during jump landings reaches 3.5× to 5.0× body weight within 25 milliseconds.<br>
+    By extending subterranean vertical deceleration distance from 0.8 mm (rigid concrete) to 2.8 mm – 3.4 mm (engineered sprung dual-joist timber floor), peak impact shock experienced by the athlete's patellar and spinal joints decreases by more than 55%.
+</div>
+
+<h2>2. Regulatory Compliance Matrix: DIN 18032-2 and EN 14904 Type A4</h2>
+<p>International sports federations (FIBA, BWF, FIVB) mandate compliance with strict empirical standards. The German Standard DIN 18032 Part 2 and European Norm EN 14904 establish the definitive benchmarks for competitive athletic timber flooring:</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Performance Indicator</th>
+            <th>Test Standard</th>
+            <th>Direct Vinyl on Concrete</th>
+            <th>Single Joist Fixed System</th>
+            <th>Dual-Joist Crossed Sprung Floor</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>Force Reduction (KA)</strong></td>
+            <td>DIN 18032-2 / EN 14808</td>
+            <td>24% ~ 32% (Fail)</td>
+            <td>52% ~ 56% (Standard)</td>
+            <td><strong>58% ~ 66% (High Performance)</strong></td>
+        </tr>
+        <tr>
+            <td><strong>Vertical Deformation (VD)</strong></td>
+            <td>EN 14809</td>
+            <td>0.9 mm ~ 1.4 mm</td>
+            <td>2.2 mm ~ 2.6 mm</td>
+            <td><strong>2.8 mm ~ 3.4 mm (Optimal)</strong></td>
+        </tr>
+        <tr>
+            <td><strong>Kinetic Ball Rebound (BR)</strong></td>
+            <td>EN 12235</td>
+            <td>82% ~ 86%</td>
+            <td>91% ~ 93%</td>
+            <td><strong>93% ~ 96% (True Bounce)</strong></td>
+        </tr>
+        <tr>
+            <td><strong>Rolling Load Capacity</strong></td>
+            <td>EN 1569</td>
+            <td>800 N (Surface tearing)</td>
+            <td>1,500 N</td>
+            <td><strong>≥ 2,500 N (Telescopic bleachers)</strong></td>
+        </tr>
+        <tr>
+            <td><strong>Surface Slip Friction</strong></td>
+            <td>EN 13036-4 (Pendulum)</td>
+            <td>Variable (65 ~ 75)</td>
+            <td>80 ~ 95</td>
+            <td><strong>85 ~ 105 (FIBA Approved)</strong></td>
+        </tr>
+        <tr>
+            <td><strong>Expected Service Life</strong></td>
+            <td>Empirical Field Data</td>
+            <td>5 ~ 8 Years</td>
+            <td>15 ~ 25 Years</td>
+            <td><strong>35 ~ 50 Years (Multi-refinish)</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>3. Structural Anatomy of Modern Sprung Flooring Substructures</h2>
+<p>An engineered sprung sports floor is a multi-tier architectural assembly where every layer performs a defined structural role:</p>
+<ol>
+    <li><strong>Vapor Retarder Membrane:</strong> Continuous 0.25 mm (10-mil) virgin high-density polyethylene (HDPE) laid directly over cured concrete with 150 mm overlapping seams sealed with moisture-resistant acrylic tape.</li>
+    <li><strong>Resilient Elastomeric Kinetic Pads:</strong> Dual-durometer EPDM or cellular polyurethane kinetic pads (durometer 50 to 60 Shore A). Conical and grooved profiles provide progressive resistance: initial compliance under light foot traffic, stiffening dynamically under aggressive athletic loads.</li>
+    <li><strong>Dual-Joist Subterranean Sleeper Framework:</strong> Kiln-dried, finger-jointed LVL or selected pine battens treated with borate anti-fungal preservative. Lower and upper joists are oriented at 90-degree crossed angles to create an acoustic air bridge and continuous 3D load dissipation.</li>
+    <li><strong>Load Distribution Subfloor Sheathing:</strong> Exterior-grade, APA-rated 15 mm tongue-and-groove plywood subflooring fastened with staggered seams and a 6 mm perimeter expansion spacing between panels.</li>
+    <li><strong>Surface Wear Layer Hardwood:</strong> Solid tongue-and-groove North American Hard Maple (<em>Acer saccharum</em>) or selected European Beech, precision-milled to 20 mm or 22 mm thickness, graded under MFMA standards with an average Janka hardness rating of 1,450 lbf (6,450 N).</li>
+</ol>
+
+<h2>4. Moisture Vapor Mitigation & Relative Humidity Testing</h2>
+<p>Concrete moisture emission is the leading cause of subterranean hardwood buckling, cupping, and fungal rot. Prior to <a href="https://www.ldksportsequipment.com/sports-wood-flooring-installation/">sports flooring installation</a>, contractors must conduct empirical relative humidity testing:</p>
+<ul>
+    <li><strong>In-Situ Relative Humidity (ASTM F2170):</strong> Internal concrete slab RH must measure ≤ 75% before subfloor timber placement. If RH exceeds 75%, an epoxy moisture mitigation barrier (ASTM F3010) must be applied.</li>
+    <li><strong>Calcium Chloride Moisture Vapor Emission Rate (ASTM F1869):</strong> Maximum acceptable threshold is 3.0 lbs / 1,000 ft² / 24 hours.</li>
+    <li><strong>Facility HVAC Acclimation:</strong> Hardwood planks must be stored within the final enclosed arena for a minimum of 7 to 10 days with HVAC operating continuously between 18°C–24°C and relative humidity maintained strictly between 35% and 50%.</li>
+</ul>
+
+<h2>5. Turnkey Installation & Quality Verification Checklist</h2>
+<div class="checklist">
+    <div class="checklist-item"><span class="check-badge">[✓]</span> Concrete slab flat within ±3 mm over a 3.0 m straightedge radius.</div>
+    <div class="checklist-item"><span class="check-badge">[✓]</span> Slab relative humidity confirmed ≤ 75% per ASTM F2170 in-situ probe testing.</div>
+    <div class="checklist-item"><span class="check-badge">[✓]</span> 10-mil HDPE vapor barrier installed with 150 mm sealed overlap seams.</div>
+    <div class="checklist-item"><span class="check-badge">[✓]</span> Dual-durometer EPDM pads spaced according to structural deflection calculation.</div>
+    <div class="checklist-item"><span class="check-badge">[✓]</span> 90-degree crossed double-joist lattice anchored with expansion boundary gaps.</div>
+    <div class="checklist-item"><span class="check-badge">[✓]</span> MFMA First Grade Hard Maple acclimated to facility equilibrium moisture content (EMC 7%–9%).</div>
+    <div class="checklist-item"><span class="check-badge">[✓]</span> EN 14904 Type A4 force reduction certified (KA ≥ 58%, VD 2.8 mm – 3.4 mm).</div>
+</div>
+
+<div class="author-box">
+    <div class="author-title">Official Engineering Support & Technical Contacts</div>
+    <p>For stadium architects, university athletic directors, and general construction contractors requiring project-specific CAD details, architectural CSI specifications, and subfloor load calculations, please consult the engineering staff at <a href="https://www.ldksportsequipment.com/">LDK Sports Equipment</a>. LDK engineers deliver certified FIBA Level 1 competition flooring solutions worldwide.</p>
+</div>
+
+</body>
+</html>

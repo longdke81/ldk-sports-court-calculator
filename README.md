@@ -36,7 +36,14 @@ Automated gatekeeper for concrete subfloor laser leveling (DIN 18202 Class 4, $<
 
 ---
 
-## Quickstart & Installation
+## Technical Whitepapers & Specification Guides
+
+Official engineering documentation published by the LDK Technical Standards Committee:
+- [2026 Panoramic Padel Court Structural & Safety Engineering Whitepaper (PDF)](./docs/whitepapers/ldk_panoramic_padel_court_engineering_whitepaper_2026.pdf) — Eurocode 1 wind pressure calculations, 12mm EN 12150-1 tempered glass safety, and FIP compliance.
+- [Indoor Sports Hardwood Flooring Engineering Specification Guide (PDF)](./docs/whitepapers/ldk_indoor_sports_flooring_specification_guide_2026.pdf) — Biomechanics, DIN 18032-2 & EN 14904 Type A4 standards, and double-joist subfloor architecture.
+- Full documentation catalog: [docs/whitepapers/](./docs/whitepapers/README.md)
+
+---
 
 ### Using in Claude Desktop / Cursor / Windsurf
 
