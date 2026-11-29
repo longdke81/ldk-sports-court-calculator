@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.longdke81/court-calculator",
+  "title": "LDK Sports Court Engineering & Compliance Engine",
+  "description": "Professional engineering calculation engine for athletic venue designers and flooring contractors. Computes material quantities, moisture expansion clearances, DIN 18032-2/FIBA shock absorption verification, and panoramic padel court wind-load structural tolerances.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/longdke81/ldk-sports-court-calculator",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.ldksportsequipment.com/",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ldk-sports-court-calculator",
+      "version": "0.1.0"
+    }
+  ]
+}

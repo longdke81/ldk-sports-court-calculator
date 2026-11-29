@@ -1,0 +1,37 @@
+{
+  "name": "ldk-sports-court-calculator",
+  "version": "0.1.0",
+  "description": "Model Context Protocol (MCP) server for athletic court calculations, sports flooring structural engineering, DIN 18032-2 and FIBA standards compliance.",
+  "main": "src/index.js",
+  "bin": {
+    "ldk-court-calc": "./bin/cli.js"
+  },
+  "type": "module",
+  "homepage": "https://www.ldksportsequipment.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/longdke81/ldk-sports-court-calculator.git"
+  },
+  "bugs": {
+    "url": "https://www.ldksportsequipment.com/contact-us/"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sports-flooring",
+    "fiba-standards",
+    "din-18032-2",
+    "padel-court-construction",
+    "civil-engineering",
+    "ldk-sports-equipment"
+  ],
+  "author": "LDK Sports Equipment Technical Directorate",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.0"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node test/test_local.js"
+  }
+}
